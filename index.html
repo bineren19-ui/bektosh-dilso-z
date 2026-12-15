@@ -1062,11 +1062,11 @@
     revealEls.forEach(function(el){ el.classList.add('in-view'); });
   }
 
-  /* ---------- November 2026 calendar ---------- */
+   /* ---------- December 2026 calendar ---------- */
   (function buildCalendar(){
     var grid = document.getElementById('calendarGrid');
     if (!grid) return;
-    var dowNames = ['Du','Se','Ch','Pa','Ju','Sh','Ya']; // Dushanba..Yakshanba (Mon-first)
+    var dowNames = ['Du','Se','Ch','Pa','Ju','Sh','Ya']; // Dushanba..Yakshanba
     dowNames.forEach(function(d){
       var el = document.createElement('div');
       el.className = 'dow';
@@ -1074,9 +1074,9 @@
       grid.appendChild(el);
     });
 
-    var year = 2026, month = 10; // November (0-indexed)
-    var firstDay = new Date(year, month, 1).getDay(); // 0=Sun..6=Sat
-    var mondayIndex = (firstDay + 6) % 7; // convert to Mon-first index
+    var year = 2026, month = 11; // Dekabr (0 dan boshlab sanaladi)
+    var firstDay = new Date(year, month, 1).getDay(); // 0=Yakshanba..6=Shanba
+    var mondayIndex = (firstDay + 6) % 7; // hafta Dushanbadan boshlanadi
     var daysInMonth = new Date(year, month + 1, 0).getDate();
 
     for (var i = 0; i < mondayIndex; i++){
